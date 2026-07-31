@@ -39,7 +39,7 @@ def twaManifest = [
     // - short_name: Shorter string used if |name| is too long.
     // - url: Absolute path of the URL to launch the app with (e.g '/create').
     // - icon: Name of the resource in the drawable folder to use as an icon.
-    shortcuts: [[name:'Quick Workout', short_name:'Quick Workout', url:'https://hangtime.stevie-ray.nl/workouts/quick?utm_source=shortcut', icon:'shortcut_0'],[name:'Workouts', short_name:'Workouts', url:'https://hangtime.stevie-ray.nl/?utm_source=shortcut', icon:'shortcut_1'],[name:'Activity', short_name:'Activity', url:'https://hangtime.stevie-ray.nl/activity?utm_source=shortcut', icon:'shortcut_2']],
+    shortcuts: [[name:'Quick Workout', short_name:'Quick Workout', url:'https://hangtime.stevie-ray.nl/workouts/quick?utm_source=shortcut', icon:'shortcut_0'],[name:'Workouts', short_name:'Workouts', url:'https://hangtime.stevie-ray.nl/?utm_source=shortcut', icon:'shortcut_1'],[name:'Feed', short_name:'Feed', url:'https://hangtime.stevie-ray.nl/feed?utm_source=shortcut', icon:'shortcut_2']],
     // The duration of fade out animation in milliseconds to be played when removing splash screen.
     splashScreenFadeOutDuration: 300,
     generatorApp: 'bubblewrap-cli', // Application that generated the Android Project

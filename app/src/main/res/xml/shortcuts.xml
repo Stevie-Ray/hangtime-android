@@ -8,7 +8,7 @@
         <categories android:name='android.intent.category.LAUNCHER' />
     </shortcut>
     <shortcut android:shortcutId='shortcut2' android:enabled='true' android:icon='@drawable/shortcut_2' android:shortcutShortLabel='@string/shortcut_short_name_2' android:shortcutLongLabel='@string/shortcut_name_2'>
-        <intent android:action='android.intent.action.MAIN' android:targetPackage='nl.stevie.ray.hangtime' android:targetClass='nl.stevie.ray.hangtime.LauncherActivity' android:data='https://hangtime.stevie-ray.nl/activity?utm_source=shortcut' />
+        <intent android:action='android.intent.action.MAIN' android:targetPackage='nl.stevie.ray.hangtime' android:targetClass='nl.stevie.ray.hangtime.LauncherActivity' android:data='https://hangtime.stevie-ray.nl/feed?utm_source=shortcut' />
         <categories android:name='android.intent.category.LAUNCHER' />
     </shortcut>
 </shortcuts>

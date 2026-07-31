@@ -39,9 +39,9 @@
       "chosenMonochromeIconUrl": "https://hangtime.stevie-ray.nl/img/icons/android-shortcut-monochrome-512x512.png"
     },
     {
-      "name": "Activity",
-      "shortName": "Activity",
-      "url": "https://hangtime.stevie-ray.nl/activity?utm_source=shortcut",
+      "name": "Feed",
+      "shortName": "Feed",
+      "url": "https://hangtime.stevie-ray.nl/feed?utm_source=shortcut",
       "chosenIconUrl": "https://hangtime.stevie-ray.nl/img/icons/android-shortcut-512x512.png",
       "chosenMonochromeIconUrl": "https://hangtime.stevie-ray.nl/img/icons/android-shortcut-monochrome-512x512.png"
     }
