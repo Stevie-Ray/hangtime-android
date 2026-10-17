@@ -21,8 +21,8 @@
     "path": "/Users/stevie-ray/Sites/hangtime-android/android.keystore",
     "alias": "android"
   },
-  "appVersionName": "30000001",
-  "appVersionCode": 30000001,
+  "appVersionName": "30000002",
+  "appVersionCode": 30000002,
   "shortcuts": [
     {
       "name": "Quick Workout",
@@ -61,7 +61,7 @@
   "isChromeOSOnly": false,
   "isMetaQuest": false,
   "fullScopeUrl": "https://hangtime.stevie-ray.nl/",
-  "minSdkVersion": 23,
+  "minSdkVersion": 24,
   "orientation": "any",
   "fingerprints": [],
   "additionalTrustedOrigins": [],
@@ -80,5 +80,5 @@
     "browser",
     "window-controls-overlay"
   ],
-  "appVersion": "30000001"
+  "appVersion": "30000002"
 }
