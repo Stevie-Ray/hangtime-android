@@ -57,8 +57,8 @@ android {
         applicationId "nl.stevie.ray.hangtime"
         minSdkVersion 24
         targetSdkVersion 36
-        versionCode 30000002
-        versionName "30000002"
+        versionCode 30000003
+        versionName "30000003"
 
         // The name for the application
         resValue "string", "appName", twaManifest.name
@@ -212,6 +212,6 @@ dependencies {
     
         implementation 'com.google.androidbrowserhelper:billing:1.2.0'
     
-        implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.7.4'
+        implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.8.0'
     
 }
